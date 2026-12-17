@@ -21,12 +21,12 @@
    - Data Visualization
 
 ## Key Insights:
-   - Total Enrolment: 14,43,578
+   - Total Enrolment: 14,443,578
    - Total Schools: 2,089
    - Total Boys: 7,32,176 (50.72%)
    - Total Girls: 7,11,402 (49.28%)
    - Pucca Buildings: 1,717 Schools - Most schools have Pucca Building
-   - Total Classrooms: 39,398
+   - Total Classrooms: 51,942
    - Total Toilets: 41,828
    - Total Computers: 45,263
 
